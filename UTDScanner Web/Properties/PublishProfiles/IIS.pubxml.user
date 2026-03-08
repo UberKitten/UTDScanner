@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit http://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <_PublishTargetUrl>\\iis\c$\inetpub\wwwroot\utdscanner</_PublishTargetUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="bin/Content/robots.txt">
+      <publishTime>09/22/2016 00:11:45</publishTime>
+    </File>
+    <File Include="bin/EasyHttp.dll">
+      <publishTime>09/22/2016 00:11:45</publishTime>
+    </File>
+    <File Include="bin/itextsharp.dll">
+      <publishTime>09/22/2016 00:11:47</publishTime>
+    </File>
+    <File Include="bin/JsonFx.dll">
+      <publishTime>09/22/2016 00:11:45</publishTime>
+    </File>
+    <File Include="bin/Nancy.dll">
+      <publishTime>09/22/2016 00:11:47</publishTime>
+    </File>
+    <File Include="bin/Nancy.Hosting.Aspnet.dll">
+      <publishTime>09/22/2016 00:11:47</publishTime>
+    </File>
+    <File Include="bin/Nancy.ViewEngines.Razor.dll">
+      <publishTime>09/22/2016 00:11:47</publishTime>
+    </File>
+    <File Include="bin/System.Web.Razor.dll">
+      <publishTime>09/22/2016 00:11:45</publishTime>
+    </File>
+    <File Include="bin/UTDScanner Web.dll">
+      <publishTime>12/12/2016 05:12:03</publishTime>
+    </File>
+    <File Include="bin/UTDScanner Web.pdb">
+      <publishTime>12/10/2016 03:50:10</publishTime>
+    </File>
+    <File Include="bin/UTDScanner.exe">
+      <publishTime>12/12/2016 05:12:02</publishTime>
+    </File>
+    <File Include="bin/UTDScanner.pdb">
+      <publishTime>12/10/2016 03:50:10</publishTime>
+    </File>
+    <File Include="Content/robots.txt">
+      <publishTime>09/22/2016 00:11:45</publishTime>
+    </File>
+    <File Include="Content/styles.css">
+      <publishTime>09/22/2016 00:11:45</publishTime>
+    </File>
+    <File Include="packages.config">
+      <publishTime>09/22/2016 00:11:45</publishTime>
+    </File>
+    <File Include="Views/Base.cshtml">
+      <publishTime>09/22/2016 00:11:45</publishTime>
+    </File>
+    <File Include="Views/Home/Index.cshtml">
+      <publishTime>12/12/2016 05:02:07</publishTime>
+    </File>
+    <File Include="Views/Incident/Incident.cshtml">
+      <publishTime>09/22/2016 00:11:45</publishTime>
+    </File>
+    <File Include="Views/Incident/Index.cshtml">
+      <publishTime>09/22/2016 00:11:45</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>12/12/2016 05:12:03</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

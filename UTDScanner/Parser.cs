@@ -57,7 +57,7 @@ namespace UTDScanner
                 DatabaseUpload(incidents, modifiedfiles);
             }
 
-            Post();
+            //Post();
         }
 
         private static List<string> GetFilesToCheck(bool checkAllFiles)
